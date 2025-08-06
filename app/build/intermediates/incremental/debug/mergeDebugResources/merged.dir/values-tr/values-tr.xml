@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2" xmlns:ns2="http://schemas.android.com/tools">
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d yeni bildirim</item>
+    <item quantity="other">%d yeni bildirim</item>
+  </plurals>
+    <string name="Language">Dil</string>
+    <string name="Your_opinion_matter_to_us">Fikriniz bizim için önemli!</string>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Eve gidiş yolunu göster"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Yukarı git"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Diğer seçenekler"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Bitti"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Tümünü göster"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Bir uygulama seçin"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"KAPAT"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"AÇ"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"sil"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Function+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Üst Karakter+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"boşluk"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menü+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Ara…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Sorguyu temizle"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Arama sorgusu"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Ara"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Sorguyu gönder"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Sesli arama"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Şununla paylaş:"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"<ns1:g id="APPLICATION_NAME">%s</ns1:g> ile paylaş"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Daralt"</string>
+    <string name="accept">Kabul et</string>
+    <string name="all">Tüm</string>
+    <string name="allow_access">Erişime İzin Ver</string>
+    <string name="allow_permission">İzin ver</string>
+    <string name="allow_this_app_to_access_all_your_files">Bu uygulamanın tüm dosyalarınıza erişmesine izin verin</string>
+    <string name="app_name">MuPDF</string>
+    <string name="are_you_sure_you_want_to_permanently_delete_this_file">Bu dosyayı kalıcı olarak silmek istediğinizden emin misiniz?</string>
+    <string name="back_to_home">Ana sayfaya dön</string>
+    <string name="bottomsheet_action_collapse">Alt sayfayı daralt</string>
+    <string name="bottomsheet_action_expand">Alt sayfayı genişlet</string>
+    <string name="bottomsheet_action_expand_halfway">Yarım genişlet</string>
+    <string name="bottomsheet_drag_handle_clicked">Sürükleme tutamacına iki kez dokunuldu</string>
+    <string name="bottomsheet_drag_handle_content_description">Sürükleme tutamacı</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Yanıtla"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Reddet"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Kapat"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Gelen arama"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Devam eden arama"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Gelen arama süzülüyor"</string>
+    <string name="can_t_update_scores_check_your_internet_connection">Skorlar güncellenemiyor – internet bağlantınızı kontrol edin!</string>
+    <string name="cancel">İptal</string>
+    <string name="cannot_open_buffer">Buffer açılamadı\n</string>
+    <string name="cannot_open_document">Belge açılamıyor</string>
+    <string name="cannot_open_document_Reason">Belge açılamıyor</string>
+    <string name="cannot_open_file_Path">Dosya açılamadı: %1$s</string>
+    <string name="cannot_take_photo">Fotoğraf çekilemiyor!</string>
+    <string name="character_counter_content_description">Girilen karakter: %1$d / %2$d</string>
+    <string name="character_counter_overflowed_content_description">Karakter sınırı aşıldı %1$d / %2$d</string>
+    <string name="choose_value">Değer seçin</string>
+    <string name="clear_text_end_icon_content_description">Metni temizle</string>
+    <string gender="unknown" name="com_facebook_device_auth_instructions">&lt;b>facebook.com/device&lt;/b> adresini ziyaret et ve yukarıda gösterilen kodu gir.</string>
+    <string gender="unknown" name="com_facebook_image_download_unknown_error">Görüntü indirilirken beklenmedik bir hata oluştu.</string>
+    <string gender="unknown" name="com_facebook_internet_permission_error_message">WebView girişi için İNTERNET izni gerekiyor</string>
+    <string gender="unknown" name="com_facebook_internet_permission_error_title">AndroidManifest Hatası</string>
+    <string gender="unknown" name="com_facebook_like_button_liked">Beğendin</string>
+    <string gender="unknown" name="com_facebook_like_button_not_liked">Beğen</string>
+    <string gender="unknown" name="com_facebook_loading">Yükleniyor…</string>
+    <string gender="unknown" name="com_facebook_loginview_cancel_action">İptal</string>
+    <string gender="unknown" name="com_facebook_loginview_log_in_button">Giriş yap</string>
+    <string gender="unknown" name="com_facebook_loginview_log_in_button_continue">Facebook ile Devam Et</string>
+    <string gender="unknown" name="com_facebook_loginview_log_in_button_long">Facebook ile Giriş Yap</string>
+    <string gender="unknown" name="com_facebook_loginview_log_out_action">Çıkış Yap</string>
+    <string gender="unknown" name="com_facebook_loginview_log_out_button">Çıkış Yap</string>
+    <string gender="unknown" name="com_facebook_loginview_logged_in_as">%1$s olarak giriş yapıldı</string>
+    <string gender="unknown" name="com_facebook_loginview_logged_in_using_facebook">Facebook ile giriş yapıldı</string>
+    <string gender="unknown" name="com_facebook_send_button_text">Gönder</string>
+    <string gender="unknown" name="com_facebook_share_button_text">Paylaş</string>
+    <string gender="unknown" name="com_facebook_smart_device_instructions">Hesabını bağlamak için, mobil cihazında Facebook uygulamasını aç ve bildirimleri kontrol et.</string>
+    <string gender="unknown" name="com_facebook_smart_device_instructions_or">- VEYA -</string>
+    <string gender="unknown" name="com_facebook_smart_login_confirmation_cancel">Siz değil misiniz?</string>
+    <string gender="unknown" name="com_facebook_smart_login_confirmation_continue_as">%1$s olarak devam et</string>
+    <string gender="unknown" name="com_facebook_smart_login_confirmation_title">Girişi Onayla</string>
+    <string gender="unknown" name="com_facebook_tooltip_default">Kontrol sende - uygulamalarla paylaşmak istediğin bilgileri seç.</string>
+    <string msgid="2523291102206661146" name="common_google_play_services_enable_button">Etkinleştir</string>
+    <string msgid="227660514972886228" name="common_google_play_services_enable_text">Google Play hizmetlerini etkinleştirmezseniz %1$s çalışmaz.</string>
+    <string msgid="5122002158466380389" name="common_google_play_services_enable_title">Google Play hizmetlerini etkinleştirin</string>
+    <string msgid="7153882981874058840" name="common_google_play_services_install_button">Yükle</string>
+    <string name="common_google_play_services_install_text">%1$s, şu anda cihazınızda bulunmayan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string msgid="7215213145546190223" name="common_google_play_services_install_title">Google Play hizmetlerini edinin</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play hizmetlerinin kullanılabilirliği</string>
+    <string name="common_google_play_services_notification_ticker">Google Play Hizmetleri hatası</string>
+    <string name="common_google_play_services_unknown_issue">%1$s, Google Play hizmetleriyle ilgili sorun yaşıyor. Lütfen tekrar deneyin.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s, Google Play hizmetleri olmadan çalışmaz ve bu hizmetler cihazınız tarafından desteklenmiyor.</string>
+    <string msgid="6556509956452265614" name="common_google_play_services_update_button">Güncelle</string>
+    <string msgid="9053896323427875356" name="common_google_play_services_update_text">Google Play hizmetlerini güncellemezseniz %1$s çalışmayacak.</string>
+    <string msgid="6006316683626838685" name="common_google_play_services_update_title">Google Play hizmetlerini güncelleyin</string>
+    <string name="common_google_play_services_updating_text">%1$s, şu anda güncellenmekte olan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string name="common_google_play_services_wear_update_text">Google Play hizmetlerinin yeni sürümü gerekiyor. Kendisini kısa süre içinde güncelleyecektir.</string>
+    <string name="common_open_on_phone">Telefonda aç</string>
+    <string name="common_signin_button_text">Oturum aç</string>
+    <string name="common_signin_button_text_long">Google\'da oturum aç</string>
+    <string name="content_intro_1">PDF, Word, Excel ve PowerPoint dosyalarını kolayca açın.</string>
+    <string name="content_intro_2">PDF dosyalarına metin vurgulama ve imza ekleyebilirsiniz.</string>
+    <string name="content_intro_3">Birden fazla PDF dosyasını kolayca birleştirin.</string>
+    <string name="content_intro_4">Word, Excel dosyalarını ya da resimleri yüksek kaliteli PDF\'ye dönüştürün.</string>
+    <string name="convert_excel_to_pdf_file">Excel dosyasını PDF\'ye dönüştür</string>
+    <string name="convert_image_to_pdf_file">Resmi PDF\'ye dönüştür</string>
+    <string name="convert_to_pdf">PDF\'ye dönüştür</string>
+    <string name="convert_word_to_pdf_file">Word dosyasını PDF\'ye dönüştür</string>
+    <string name="converting">Dönüştürülüyor...</string>
+    <string name="converting_header">Dönüştürme</string>
+    <string name="copied_to_clipboard">Pano\'ya kopyalandı!</string>
+    <string name="copy">Kopyala</string>
+    <string name="copy_text">metni kopyala</string>
+    <string name="copy_text_to_the_clipboard">Metni panoya kopyala</string>
+    <string msgid="3260749812566568062" name="copy_toast_msg">"Bağlantı panoya kopyalandı"</string>
+    <string name="date">Tarih</string>
+    <string name="delete">Sil</string>
+    <string name="delete_file_successfully">Dosya başarıyla silindi!</string>
+    <string name="desc_dialog_warning_permission">Tüm özellikleri kullanabilmek için tüm izinlerin verilmesi gereklidir</string>
+    <string name="difficult_to_use">Kullanması zor</string>
+    <string name="dismiss">Kapat\n</string>
+    <string name="document_has_changes_save_them_">Belgede değişiklikler var. Kaydetmek istiyor musunuz?</string>
+    <string name="don_t_uninstall_yet">Henüz kaldırmayın</string>
+    <string name="draw_annotation">Ek açıklama çiz</string>
+    <string name="edit_annotations">Ek açıklamalar düzenle</string>
+    <string name="enter_name">Ad girin</string>
+    <string name="enter_page_number">Sayfa numarasını girin</string>
+    <string name="enter_password">Şifreyi girin</string>
+    <string name="entering_reflow_mode">Yeniden akma moduna giriyor</string>
+    <string name="error_a11y_label">Hata: geçersiz</string>
+    <string name="error_icon_content_description">Hata</string>
+    <string name="error_not_working">Hata, çalışmıyor</string>
+    <string name="excel" translatable="false">Excel</string>
+    <string name="excel_to_pdf">Excel\'den PDF\'ye</string>
+    <string name="exit">Çıkış</string>
+    <string msgid="1234962710353108940" name="expand_button_title">"Gelişmiş"</string>
+    <string name="explore">Keşfet</string>
+    <string name="exposed_dropdown_menu_content_description">Açılır menüyü göster</string>
+    <string name="fail_to_crop_photo">Fotoğraf kırpılamadı</string>
+    <string name="fail_to_load_photo">Fotoğraf yüklenemedi</string>
+    <string msgid="4566929209979330987" name="fallback_menu_item_copy_link">"Bağlantıyı kopyala"</string>
+    <string msgid="3413186855122069269" name="fallback_menu_item_open_in_browser">"Tarayıcıda aç"</string>
+    <string msgid="7145444925855055364" name="fallback_menu_item_share_link">"Bağlantıyı paylaş"</string>
+    <string name="fast_battery_drain">Hızlı batarya tüketimi</string>
+    <string name="favorite">Favoriler</string>
+    <string name="file_name_already_exist">Bu dosya adı zaten var!</string>
+    <string name="file_not_found">Dosya bulunamadı, tüm dosyalarınızı yeniden yükleyin!</string>
+    <string name="files">Dosyalar</string>
+    <string name="fill_out_text_field">Metin alanını doldurun</string>
+    <string name="format_currently_not_supported">Bu format şu an için desteklenmiyor</string>
+    <string name="get_started">Başlayın</string>
+    <string name="go_to_setting">Ayarlar\'a Git</string>
+    <string name="highlight">Vurgula</string>
+    <string name="icon_content_description">İletişim kutusu simgesi</string>
+    <string name="if_you_leave_now_the_editing_progress_will_be_lost_do_you_really_want_to_proceed_with_exiting">Şimdi çıkarsanız, tüm düzenleme ilerlemeniz kaybolacak. Devam etmek istediğinizden emin misiniz?</string>
+    <string name="image">Resim</string>
+    <string name="image_to_pdf">Resimden PDF\'ye</string>
+    <string name="import_text">İçe aktar</string>
+    <string name="ink">Mürekkep</string>
+    <string name="item_view_role_description">Sekme</string>
+    <string name="leaving_reflow_mode">Yeniden akma modundan çıkılıyor</string>
+    <string name="loading">Yükleniyor</string>
+    <string name="material_clock_toggle_content_description">ÖÖ veya ÖS\'yi seçin</string>
+    <string name="material_hour_24h_suffix">%1$s saat</string>
+    <string name="material_hour_selection">Saat seçin</string>
+    <string name="material_hour_suffix">Saat %1$s</string>
+    <string name="material_minute_selection">Dakikayı seçin</string>
+    <string name="material_minute_suffix">%1$s dakika</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Zaman girişi için saat moduna geçin.</string>
+    <string name="material_timepicker_hour">Saat</string>
+    <string name="material_timepicker_minute">Dakika</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Zamanı seçin</string>
+    <string name="material_timepicker_text_input_mode_description">Zaman girişi için metin girişi moduna geçin.</string>
+    <string name="may_be_later">Sonra</string>
+    <string name="merge_file">Dosya birleştir</string>
+    <string name="merge_multiple_pdf_files_into_one">Birden fazla PDF dosyasını tek bir dosyada birleştirin</string>
+    <string name="merge_pdf_files">PDF dosyalarını birleştir</string>
+    <string name="merging">Birleştiriliyor...</string>
+    <string name="merging_header">Birleştirme</string>
+    <string name="more">Daha fazla</string>
+    <string name="more_info">Daha fazla bilgi</string>
+    <string name="mtrl_badge_numberless_content_description">Yeni bildirim</string>
+    <string name="mtrl_checkbox_state_description_checked">İşaretlendi</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Kısmi olarak işaretlendi</string>
+    <string name="mtrl_checkbox_state_description_unchecked">İşaretlenmedi</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s içeriğini kaldır</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns2:ignore="PluralsCandidate">%1$d adetten fazla yeni bildirim</string>
+    <string name="mtrl_picker_a11y_next_month">Sonraki aya değiştir</string>
+    <string name="mtrl_picker_a11y_prev_month">Önceki aya değiştir</string>
+    <string name="mtrl_picker_announce_current_range_selection">Başlangıç tarihi seçimi: %1$s – Bitiş tarihi seçimi: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Geçerli seçim: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">yok</string>
+    <string name="mtrl_picker_cancel">İptal</string>
+    <string name="mtrl_picker_confirm">Tamam</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Tarih Seçin</string>
+    <string name="mtrl_picker_date_header_unselected">Seçilen tarih</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Bitiş tarihi: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Geçersiz biçim.</string>
+    <string name="mtrl_picker_invalid_format_example">Örnek: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Tarih biçimi: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Geçersiz aralık.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Geçerli yıla (%1$d) git</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d yılına git</string>
+    <string name="mtrl_picker_out_of_range">İzin verilen aralığın dışında: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Başlangıç tarihi – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Bitiş tarihi</string>
+    <string name="mtrl_picker_range_header_selected">%1$s-%2$s</string>
+    <string name="mtrl_picker_range_header_title">Aralık Seçin</string>
+    <string name="mtrl_picker_range_header_unselected">Başlangıç tarihi - Bitiş tarihi</string>
+    <string name="mtrl_picker_save">Kaydet</string>
+    <string name="mtrl_picker_start_date_description">Başlangıç tarihi: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tarih</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Bitiş tarihi</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Başlangıç tarihi</string>
+    <string name="mtrl_picker_text_input_day_abbr">g</string>
+    <string name="mtrl_picker_text_input_month_abbr">a</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_today_description">Bugün, %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Takvim giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Takvim görünümüne geçmek için dokunun</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Metin giriş moduna geç</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Yıl görünümüne geçmek için dokunun</string>
+    <string name="mtrl_timepicker_cancel">İptal</string>
+    <string name="mtrl_timepicker_confirm">Tamam</string>
+    <string name="name">Ad</string>
+    <string name="native_body">Metin</string>
+    <string name="native_headline">Başlık</string>
+    <string name="native_media_view">Medya Görünümü</string>
+    <string msgid="6301633601645100427" name="nav_app_bar_navigate_up_description">"Yukarı git"</string>
+    <string msgid="7456070600745802113" name="nav_app_bar_open_drawer_description">"Gezinme çekmecesini aç"</string>
+    <string name="new_to_old">Yeniye doğru</string>
+    <string name="new_update_available">🚀 Yeni güncelleme mevcut!</string>
+    <string name="next">Sonraki</string>
+    <string name="no">Hayır</string>
+    <string name="no_file_was_found">Dosya bulunamadı!</string>
+    <string name="no_further_occurrences_found">Başka bir eşleşme bulunamadı</string>
+    <string name="no_internet">İnternet yok</string>
+    <string name="no_media_hint">Depolama ortamının bilgisayar ile paylaşımı onu erişilmez yapabilir</string>
+    <string name="no_media_warning">Depolama ortamı bulunmuyor</string>
+    <string name="no_text_selected">Seçili metin bulunmuyor</string>
+    <string name="not_much_more_useful_than_the_default_features">Varsayılan özelliklerden çok daha kullanışlı değil</string>
+    <string msgid="478774118347071097" name="not_set">"Ayarlanmadı"</string>
+    <string name="not_supported">Desteklenmiyor</string>
+    <string name="nothing_to_save">Kaydedecek bir şey yok</string>
+    <string name="notifications_permission_confirm">İzin ver</string>
+    <string name="notifications_permission_decline">İzin verme</string>
+    <string name="notifications_permission_title">Uygulamanın size bildirim göndermesine izin verilsin mi?</string>
+    <string name="of">/den</string>
+    <string name="offline_dialog_image_description">Simge</string>
+    <string name="offline_dialog_text">İlginiz için teşekkür ederiz.\nTekrar internete bağlandığınızda daha fazla bilgi paylaşacağız.</string>
+    <string name="offline_notification_title">İnternete tekrar bağlandınız. Bıraktığımız yerden devam edelim</string>
+    <string name="offline_notification_title_with_advertiser">İnternete tekrar bağlandınız. %s hakkında bilgi edinmeye devam edin</string>
+    <string name="offline_opt_in_confirm">Tamam</string>
+    <string name="offline_opt_in_decline">Hayır</string>
+    <string name="offline_opt_in_message">Size reklamverenin sitesine bir bağlantının olduğu bildirim göndereceğiz.</string>
+    <string name="offline_opt_in_title">İnternete tekrar bağlandığınızda reklamı açın.</string>
+    <string name="ok">Tamam</string>
+    <string name="okay">Tamam\n</string>
+    <string name="old_to_new">Eskiye doğru</string>
+    <string name="others">Diğer</string>
+    <string name="outline_title">İçindekiler Tablosu</string>
+    <string name="page_not_found">Sayfa bulunamadı!</string>
+    <string name="parent_directory">[Bir seviye üste çık]</string>
+    <string name="password_toggle_content_description">Şifreyi göster</string>
+    <string name="pdf" translatable="false">PDF</string>
+    <string name="pdf_merged_failed">PDF birleştirme başarısız!!!</string>
+    <string name="pdf_reader">PDF Okuyucu</string>
+    <string name="picker_title_App_Ver_Dir">%1$s %2$s: %3$s</string>
+    <string name="please_draw_anything">Bir şeyler çizin!</string>
+    <string name="please_enter_another_name">Lütfen başka bir isim girin!</string>
+    <string name="please_enter_number">Lütfen bir numara girin!</string>
+    <string name="please_enter_the_reason_why_you_uninstall_the_app_here">Lütfen uygulamayı neden kaldırdığınızı belirtin</string>
+    <string name="please_enter_your_file_name">Lütfen dosya adını girin!</string>
+    <string name="please_give_rating">Lütfen bizi değerlendirin!</string>
+    <string name="please_select_image">Lütfen bir resim seçin!</string>
+    <string name="please_select_language_to_continue">Devam etmek için dil seçin</string>
+    <string name="please_select_text">Lütfen metni seçin!</string>
+    <string name="ppt" translatable="false">PPT</string>
+    <string msgid="7961817945132860002" name="preference_copied">"\"<ns1:g id="SUMMARY">%1$s</ns1:g>\" panoya kopyalandı."</string>
+    <string name="print">Yazdır</string>
+    <string name="print_failed">Yazdırma başarısız</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+    <string name="rate">Değerlendir</string>
+    <string name="rate_us">Bizi değerlendirin</string>
+    <string name="rename">Yeniden Adlandır</string>
+    <string name="rename_file_successfully">Dosya başarıyla yeniden adlandırıldı</string>
+    <string name="request_update_application_fail">Güncelleme isteği başarısız oldu!</string>
+    <string name="s1">Resmi kaydet</string>
+    <string name="s2">Reklamın, Resim galerisine resim kaydetmesine izin verilsin mi?</string>
+    <string name="s3">Kabul et</string>
+    <string name="s4">Reddet</string>
+    <string name="s5">Takvim etkinliği oluştur</string>
+    <string name="s6">Reklamın, takvim etkinliği oluşturmasına izin verilsin mi?</string>
+    <string name="s7">Test Reklamı</string>
+    <string name="save">Kaydet</string>
+    <string name="save_as">Farklı kaydet...</string>
+    <string name="save_file_successfully">Dosya başarıyla kaydedildi!</string>
+    <string name="search">Ara</string>
+    <string name="search_backwards">Geriye doğru ara</string>
+    <string name="search_document">Belge ara</string>
+    <string name="search_file">Dosya ara</string>
+    <string name="search_forwards">İleriye doğru ara</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Ara"</string>
+    <string name="search_page">Arama Sayfası</string>
+    <string name="searching_">Aranıyor</string>
+    <string name="searchview_clear_text_content_description">Metni temizle</string>
+    <string name="searchview_navigation_content_description">Geri</string>
+    <string name="select">Seç</string>
+    <string name="select_file">Dosya seçin</string>
+    <string name="select_image">Resim seçin</string>
+    <string name="select_text">Metin seç</string>
+    <string name="settings">Ayarlar</string>
+    <string name="share">Paylaş</string>
+    <string name="share_file">Dosya paylaş</string>
+    <string name="share_file_successfully">Dosya başarıyla paylaşıldı!</string>
+    <string name="side_sheet_accessibility_pane_title">Yan Sayfa</string>
+    <string name="size">Boyut</string>
+    <string name="something_went_wrong">Bir şeyler yanlış gitti!</string>
+    <string name="sort_by">Sırala</string>
+    <string name="start">Başla</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="still_want_to_uninstall">Yine de kaldırmak istiyor musunuz?</string>
+    <string name="storage">Depolama</string>
+    <string name="strike_out">Üstünü çiz</string>
+    <string name="success">Başarı</string>
+    <string name="successfully_converted">Başarıyla dönüştürüldü</string>
+    <string name="successfully_merged">Başarıyla birleştirildi</string>
+    <string msgid="5190123168583152844" name="summary_collapsed_preference_list">"<ns1:g id="CURRENT_ITEMS">%1$s</ns1:g>, <ns1:g id="ADDED_ITEMS">%2$s</ns1:g>"</string>
+    <string name="text_not_found">Metin bulunamadı</string>
+    <string name="text_permission">Bu uygulama doğru çalışabilmesi için aşağıdaki izinlere ihtiyaç duyar</string>
+    <string name="thank_u">Teşekkürler!</string>
+    <string name="thank_you_for_choosing_us">Bizi seçtiğiniz için teşekkür ederiz</string>
+    <string name="the_file_has_been_prepared">Dosya hazırlandı!</string>
+    <string name="the_file_has_been_successfully_converted_and_saved_to_your_device">Dosya başarıyla dönüştürüldü ve cihazınıza kaydedildi</string>
+    <string name="the_file_has_been_successfully_merged_and_saved_to_your_device">Dosya başarıyla birleştirildi ve cihazınıza kaydedildi</string>
+    <string name="this_action_may_contain_advertising">Bu işlem reklam içerebilir</string>
+    <string name="this_is_item_sample">Bu bir örnek öğedir!</string>
+    <string name="title_intro_1">Farklı dosya formatlarını okuma</string>
+    <string name="title_intro_2">PDF düzenleme</string>
+    <string name="title_intro_3">PDF birleştirme</string>
+    <string name="title_intro_4">Anında PDF dönüştürme</string>
+    <string name="toggle_links">Bağlantıları vurgula ve etkinleştir</string>
+    <string name="too_many_ads">Çok fazla reklam</string>
+    <string name="tools">Araçlar</string>
+    <string name="try_again">Tekrar dene</string>
+    <string name="tt_add_bad_reason">Kötü olduğunu düşünme nedeninizi ekleyin</string>
+    <string name="tt_bad">Kötü</string>
+    <string name="tt_choose_language">tr</string>
+    <string name="tt_comment_num">%1$s inceleme</string>
+    <string name="tt_count_down_view">Atla</string>
+    <string name="tt_dislike_header_tv_back">Geri</string>
+    <string name="tt_dislike_header_tv_title">Seç</string>
+    <string name="tt_display_error">Görüntü hatası</string>
+    <string name="tt_done">Bitti</string>
+    <string name="tt_feedback_experience_text">Hizmetimizi iyileştirmeye devam edeceğiz.</string>
+    <string name="tt_feedback_submit_text">Geri bildirim gönderdiniz! Lütfen tekrar göndermeyin.</string>
+    <string name="tt_feedback_thank_text">Geri bildiriminiz için teşekkürler!</string>
+    <string name="tt_feel_hint">Bu reklamın sizi nasıl hissettirdiğini bize anlatın</string>
+    <string name="tt_good">İyi</string>
+    <string name="tt_like_this_ad">Bu reklamı beğendiniz mi?</string>
+    <string name="tt_logo_en">Reklamlar</string>
+    <string name="tt_multiple_ad_indicator">reklam %1$d / %2$d</string>
+    <string name="tt_negtiveBtnBtnText">Ayrıl</string>
+    <string name="tt_not_bad">Fena değil</string>
+    <string name="tt_other_reason">Diğer nedenle</string>
+    <string name="tt_postiveBtnText">Devam Et</string>
+    <string name="tt_privacy_title">Gizlilik Politikası</string>
+    <string name="tt_report_this_ad">İyileştirmemize yardımcı olmak için bu reklamı bildirin</string>
+    <string name="tt_reward_feedback">Geri Bildirim</string>
+    <string name="tt_reward_full_skip">%1$s saniye sonra atla</string>
+    <string name="tt_reward_msg">Ödülünüzü talep etmek için videonun tamamını izleyin</string>
+    <string name="tt_reward_screen_skip_tx">Atla</string>
+    <string name="tt_select_reason">Lütfen nedenini seçin</string>
+    <string name="tt_suggestion_commit">Gönder</string>
+    <string name="tt_video_download_apk">Hemen İndir</string>
+    <string name="tt_video_mobile_go_detail">Şimdi Görüntüle</string>
+    <string name="tv_continue">Devam Et</string>
+    <string name="underline">Altını çiz</string>
+    <string name="uninstall">Kaldır</string>
+    <string name="unresponsive_or_laggy">Yanıt vermiyor veya yavaş</string>
+    <string name="update_application_fail">Uygulama güncellemesi başarısız oldu!</string>
+    <string name="update_application_success">Uygulama başarıyla güncellendi!</string>
+    <string name="update_now">Şimdi güncelle</string>
+    <string name="updated_and_ready_welcome_back">Güncellendi ve hazır – tekrar hoş geldiniz!</string>
+    <string name="upgrade_now_for_a_smoother_experience_bug_fixes_for_better_performance">Daha sorunsuz bir deneyim ve performans iyileştirmeleri için şimdi güncelleyin. ⚡</string>
+    <string msgid="5138405918326871307" name="v7_preference_off">"KAPALI"</string>
+    <string msgid="27351710992731591" name="v7_preference_on">"AÇIK"</string>
+    <string name="view_pdf">PDF\'yi görüntüle</string>
+    <string name="watermark_label_prefix">AdMob - </string>
+    <string name="we_couldn_t_convert_your_file_please_try_again">Dosyanızı dönüştüremedik, lütfen tekrar deneyin.</string>
+    <string name="we_couldn_t_merge_your_file_nplease_try_again">Dosyanızı birleştiremedik, lütfen tekrar deneyin.</string>
+    <string name="we_d_greatly_appreciate_if_you_can_rate_us">Eğer %s\'yi beğendiyseniz, lütfen Google Play\'de bizi değerlendiriniz.</string>
+    <string name="welcome_back">Hoş geldiniz!</string>
+    <string name="what_problems_do_you_encounter_during_use">Uygulamayı kullanırken karşılaştığınız sorunlar nelerdir?</string>
+    <string name="why_did_you_uninstall_the_app">Uygulamayı neden kaldırdınız?</string>
+    <string name="word" translatable="false">Word</string>
+    <string name="word_to_pdf">Word\'den PDF\'ye</string>
+    <string name="yes">Evet</string>
+</resources>

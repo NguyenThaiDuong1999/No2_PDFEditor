@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment" >
+    <action
+        android:id="@+id/global_action_to_editPdfFragment"
+        app:destination="@id/editPdfFragment" />
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.main.MainFragment"
+        android:label="MainFragment"
+        tools:layout="@layout/fragment_main">
+        <action
+            android:id="@+id/action_mainFragment_to_searchFragment"
+            app:destination="@id/searchFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right" />
+        <action
+            android:id="@+id/action_mainFragment_to_editPdfFragment"
+            app:destination="@id/editPdfFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <action
+            android:id="@+id/action_mainFragment_to_selectFileFragment"
+            app:destination="@id/selectFileFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <action
+            android:id="@+id/action_mainFragment_to_languageFragment"
+            app:destination="@id/languageFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <action
+            android:id="@+id/action_mainFragment_to_selectImageFragment"
+            app:destination="@id/selectImageFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.search.SearchFragment"
+        android:label="SearchFragment"
+        tools:layout="@layout/fragment_search" >
+        <action
+            android:id="@+id/action_searchFragment_to_editPdfFragment"
+            app:destination="@id/editPdfFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/editPdfFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.edit_pdf.EditPdfFragment"
+        android:label="EditPdfFragment"
+        tools:layout="@layout/fragment_edit_pdf">
+        <argument
+            android:name="fileModel"
+            app:argType="com.pdfeditor.readdocument.filereader.data.database.entities.FilesModel" />
+    </fragment>
+    <fragment
+        android:id="@+id/selectFileFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.select_file.SelectFileFragment"
+        android:label="SelectFileFragment"
+        tools:layout="@layout/fragment_select_file" >
+
+        <argument
+            android:name="option"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_selectFileFragment_to_convertingFragment"
+            app:destination="@id/convertingFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"
+            />
+        <action
+            android:id="@+id/action_selectFileFragment_to_fragmentMerging"
+            app:destination="@id/fragmentMerging"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.screen_base.language.LanguageFragment"
+        android:label="LanguageFragment"
+        tools:layout="@layout/fragment_language"/>
+    <fragment
+        android:id="@+id/convertingFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.converting.ConvertingFragment"
+        android:label="ConvertingFragment"
+        tools:layout="@layout/fragment_converting">
+        <action
+            android:id="@+id/action_convertingFragment_to_successFragment"
+            app:destination="@id/successFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <argument
+            android:name="typeConvert"
+            app:argType="string" />
+        <argument
+            android:name="filePath"
+            app:argType="string" />
+        <argument
+            android:name="arrayPathPdf"
+            app:argType="string[]"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+    <fragment
+        android:id="@+id/successFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.success.SuccessFragment"
+        android:label="SuccessFragment"
+        tools:layout="@layout/fragment_success">
+        <argument
+            android:name="fileModel"
+            app:argType="com.pdfeditor.readdocument.filereader.data.database.entities.FilesModel" />
+        <action
+            android:id="@+id/action_successFragment_to_editPdfFragment"
+            app:destination="@id/editPdfFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <argument
+            android:name="isConverted"
+            app:argType="boolean"
+            android:defaultValue="true" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/fragmentMerging"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.merging.MergingFragment"
+        android:label="FragmentMerging"
+        tools:layout="@layout/fragment_merging">
+        <argument
+            android:name="arrayPathPdf"
+            app:argType="string[]"
+            />
+
+        <argument
+            android:name="pathFilePdfMerge"
+            app:argType="string"
+            />
+        <action
+            android:id="@+id/action_fragmentMerging_to_successFragment"
+            app:destination="@id/successFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/selectImageFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.select_image.SelectImageFragment"
+        android:label="SelectImageFragment"
+        tools:layout="@layout/fragment_select_image">
+
+        <action
+            android:id="@+id/action_selectImageFragment_to_imageSelectedFragment"
+            app:destination="@id/imageSelectedFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/imageSelectedFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.image_selected.ImageSelectedFragment"
+        android:label="ImageSelectedFragment"
+        tools:layout="@layout/fragment_image_selected">
+        <action
+            android:id="@+id/action_imageSelectedFragment_to_convertingFragment"
+            app:destination="@id/convertingFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+        <action
+            android:id="@+id/action_imageSelectedFragment_to_cropImageFragment"
+            app:destination="@id/cropImageFragment"
+            app:enterAnim="@anim/fade_slide_in_right"
+            app:exitAnim="@anim/fade_slide_out_left"
+            app:popEnterAnim="@anim/fade_slide_in_left"
+            app:popExitAnim="@anim/fade_slide_out_right"/>
+    </fragment>
+    <fragment
+        android:id="@+id/cropImageFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.crop_image.CropImageFragment"
+        android:label="CropImageFragment"
+        tools:layout="@layout/fragment_crop_image">
+        <argument
+            android:name="pathImage"
+            app:argType="string" />
+
+        <argument
+            android:name="idImage"
+            app:argType="string" />
+    </fragment>
+</navigation>

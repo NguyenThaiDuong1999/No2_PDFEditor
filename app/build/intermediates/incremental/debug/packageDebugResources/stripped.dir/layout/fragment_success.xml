@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center"
+        android:text="@string/success"
+        android:textColor="@color/color_700"
+        android:textSize="20sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:background="@color/white"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/color_200"
+        android:layout_marginBottom="37dp"/>
+
+    <ImageView
+        android:layout_width="205dp"
+        android:layout_height="160dp"
+        android:src="@drawable/img_success_pdf"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:textColor="@color/color_700"
+        android:text="@string/successfully_converted"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tv_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:textColor="@color/color_500"
+        android:text="@string/the_file_has_been_successfully_converted_and_saved_to_your_device"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_medium"
+        android:layout_marginBottom="38dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_view_pdf"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="16dp"
+        android:textColor="@color/white"
+        android:background="@drawable/bg_btn_app_gradient"
+        android:text="@string/view_pdf"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tv_back_to_home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="24dp"
+        android:textColor="@color/color_700"
+        android:text="@string/back_to_home"
+        android:gravity="center"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:layout_marginBottom="6dp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/fr_ads" />
+</LinearLayout>

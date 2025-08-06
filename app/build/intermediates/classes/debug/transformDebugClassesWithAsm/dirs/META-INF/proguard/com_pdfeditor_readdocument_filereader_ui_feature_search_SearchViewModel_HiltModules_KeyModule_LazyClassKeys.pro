@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.pdfeditor.readdocument.filereader.ui.feature.search.SearchViewModel

@@ -1,0 +1,1094 @@
+[
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_in.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_allow_all.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_allow_all.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_border_item_language_default.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/border_item_language_default.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_merge_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_merge_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_japan_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_japan_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/navigation_nav_app.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/navigation/nav_app.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_search.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_camera.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_camera.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_china_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_china_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_span.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_span.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_banner_recent.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/banner_recent.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_history_select.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_history_select.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_span_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_span_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_inter_regular.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/inter_regular.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_poppins_regular.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/poppins_regular.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_copy.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_copy.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_gradient_10dp.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_gradient_10dp.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_uninstall.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_uninstall.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_add_image.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_add_image.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_loading.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_loading.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_intro_not_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_intro_not_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_welcome_back.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_welcome_back.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_share_setting.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_share_setting.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_item_tools.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_item_tools.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/raw_animation_hand.json.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/raw/animation_hand.json"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_type_history.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_type_history.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/xml_remote_config_defaults.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/xml/remote_config_defaults.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_f5.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_f5.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_checkbox_normal.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/checkbox_normal.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_circle_color_400.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/circle_color_400.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_intro_selected.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_intro_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_tools_selector.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_tools_selector.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_settings_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_settings_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_zoom_out.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/zoom_out.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_back_white.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_back_white.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_switch_track.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/switch_track.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_language_setting.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_language_setting.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_native_large_language_custom.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/native_large_language_custom.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_settings.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_logo_app.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_logo_app.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_small_button_below.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_small_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_files.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_print_dialog.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/print_dialog.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_splash.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_splash.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_preview_grid_item.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_grid_item.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_button_color_app_circle.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_button_color_app_circle.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_edit_gray.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_edit_gray.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_russia_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_russia_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_sheet_save.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_save.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_china.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_china.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_sheet_set_name.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_set_name.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_flip_out.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/flip_out.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_icon_ad.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_icon_ad.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_edit_red.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_edit_red.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_warning.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_slide_in_left.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_slide_in_left.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_arrow_down.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_arrow_down.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_select_image.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_select_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_circle_excel.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/circle_excel.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_switch_thumb.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/switch_thumb.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_check_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_check_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_more_info.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_more_info.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_search_color_700.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_search_color_700.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_bengali_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_bengali_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_app_color_12dp.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_app_color_12dp.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_excel_to_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_excel_to_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_back_arrow.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_back_arrow.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_ppt.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_ppt.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_crop_image.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_crop_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_banner_word.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/banner_word.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_app_color.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_app_color.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_preview_pager_item_layout.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_pager_item_layout.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_eraser.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_eraser.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_large_button_above.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_large_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_small_button_below.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_small_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_intro.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_edit_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_edit_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_header_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/header_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_underline.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_underline.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_brazil_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_brazil_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_poppins_semibold.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/poppins_semibold.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_ger.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_ger.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_settings.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_confirm_exit.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_confirm_exit.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_permission.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_intro_2.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_intro_2.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_hindi.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_hindi.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_border_item_language_select.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/border_item_language_select.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_slide_out_left.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_slide_out_left.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_shimmer_native_large_language_custom.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/shimmer_native_large_language_custom.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_image_selected.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_office_view.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_office_view.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/raw_hand_lfo.json.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/raw/hand_lfo.json"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_crop.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_crop.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_sheet_short.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_short.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_gilroy_medium.otf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/gilroy_medium.otf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_type_files.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_type_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_success_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_success_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_edit_pdf.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_edit_pdf.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_gilroy_regular.otf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/gilroy_regular.otf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_fav_files_select.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_fav_files_select.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_gilroy_bold.otf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/gilroy_bold.otf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_word.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_word.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_header_more_info.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/header_more_info.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_tools.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_tools.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_intro_full_screen.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_intro_full_screen.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_french_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_french_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_highlight.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_highlight.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_fav_files.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_fav_files.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_intro_1.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_intro_1.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_banner_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/banner_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_converting.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_converting.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_merging.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_merging.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_tv_ads.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_tv_ads.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_0.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_0.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_intro.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_en.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_en.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_button.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/button.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_splash.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_draw.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_draw.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_preview_grid_fragment.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_grid_fragment.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_image_to_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_image_to_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_small_button_above.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_small_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_language_start.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_language_start.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_search_bar_white.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_search_bar_white.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/xml_file_paths.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_info.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/info.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_accept.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_accept.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_transparent.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_transparent.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_a_rap_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_a_rap_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_banner_ppt.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/banner_ppt.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_next_gray.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_next_gray.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_rating.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_rating.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_large_button_below.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_large_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_korean_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_korean_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_files.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_intro.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_header_ppt.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/header_ppt.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_sheet_rename.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_rename.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_sheet_more_action.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_more_action.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_busy.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/busy.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_empty.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_empty.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_word_to_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_word_to_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_rd_un_select_why.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/rd_un_select_why.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_shimmer_custom_all.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/shimmer_custom_all.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_shimmer_permission.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_strike_out.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_strike_out.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_image_demo.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/image_demo.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_gilroy_semibold.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/gilroy_semibold.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_header_excel.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/header_excel.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_circle_word.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/circle_word.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_share.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_share.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_2.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_2.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_poppins_medium.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/poppins_medium.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_more_dot.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_more_dot.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_slide_out_right.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_slide_out_right.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_policy_setting.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_policy_setting.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_files_selector.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_files_selector.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_close_gray.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_close_gray.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_app_gradient.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_app_gradient.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_back.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/navigation_nav_main.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/navigation/nav_main.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_intro.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_1.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_1.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_image_selected.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_container.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_container.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_more_info.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_more_info.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_4.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_4.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_delete_app.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_delete_app.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_arrow_right.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_arrow_right.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_inter_medium.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/inter_medium.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_policy.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_policy.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_delete_white.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_delete_white.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_excel.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_excel.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_item_language.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_item_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_bottom_navigation.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_navigation.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_header_word.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/header_word.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_success.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_success.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_no_internet.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_no_internet.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_favorite.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_favorite.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_checkbox_select_image.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/checkbox_select_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_back_bg.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/back_bg.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_textentry.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/textentry.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_stroke_image_selected.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/stroke_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_circle_ppt.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/circle_ppt.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_allow_access.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_allow_access.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_delete.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_delete.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_5.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_5.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_hindi_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_hindi_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_tools_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_tools_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/xml_shortcuts.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/xml/shortcuts.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_search_page.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_search_page.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_select_file.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_select_file.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_turkey_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_turkey_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_search_gray.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_search_gray.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_permission.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_delete.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_delete.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_circle_pdf.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/circle_pdf.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_back_black.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_back_black.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_fav_selector.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_fav_selector.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_out.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_native.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_native.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_item_language_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_item_language_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_intro_3.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_intro_3.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_rotate_out.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/rotate_out.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_port.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_port.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_convert_error.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_convert_error.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_files.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_dialog_app.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_dialog_app.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_btn_disable.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_btn_disable.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_rotate_in.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/rotate_in.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_error_convert.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_error_convert.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_permission.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_permission.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_flip_in.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/flip_in.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_close_dialog.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_close_dialog.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_history.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_history.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_problem.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_problem.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_delete_imagae.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_delete_imagae.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_english_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_english_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_dialog_warning_permission.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_warning_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_rd_select_why.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/rd_select_why.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_large_button_above.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_large_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_search_bar.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_search_bar.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_activity_welcome_back.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_welcome_back.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_main.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_main.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_count_image_selected.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_count_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_native_custom_all.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/native_custom_all.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_fra.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_fra.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/raw_json_loading.json.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/raw/json_loading.json"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_poppins_bold.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/poppins_bold.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_search_files.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_search_files.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_portuguese_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_portuguese_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/font_inter_semi_bold.ttf.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/font/inter_semi_bold.ttf"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_search_page.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_search_page.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_dialog_white.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_dialog_white.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_german_flag.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_german_flag.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_checkbox_select.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/checkbox_select.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_native_ad.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_native_ad.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_intro_full_screen.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_intro_full_screen.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_image.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_fav_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_fav_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_setting_selector.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_setting_selector.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/raw_json_hand_permission.json.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/raw/json_hand_permission.json"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_star_3.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_star_3.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_bg_allow_per.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/bg_allow_per.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_large_button_below.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_large_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/raw_json_cat.json.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/raw/json_cat.json"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_rate_setting.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_rate_setting.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_intro_ads_native.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_intro_ads_native.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_fav.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_fav.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_zoom_in.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/zoom_in.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_banner_excel.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/banner_excel.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/anim_fade_slide_in_right.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/anim/fade_slide_in_right.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_ads_native_small_button_above.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_small_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_img_intro_4.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/img_intro_4.png"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_ic_files_select.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/ic_files_select.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_fragment_tools.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_tools.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/layout_item_answer.xml.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_answer.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-debug-100:/drawable_flag_indonesia.png.flat",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/drawable/flag_indonesia.png"
+    }
+]

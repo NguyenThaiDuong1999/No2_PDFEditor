@@ -1,0 +1,298 @@
+[
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_rating.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_rating.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_merging.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_merging.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/preview_pager_item_layout.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_pager_item_layout.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_type_files.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_type_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_image_selected.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/native_large_language_custom.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/native_large_language_custom.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_language.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/preview_grid_fragment.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_grid_fragment.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_convert_error.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_convert_error.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_intro_full_screen.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_intro_full_screen.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_main.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_main.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_intro.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_large_button_above.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_large_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_intro.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_permission.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_image_selected.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_image_selected.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_permission.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_office_view.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_office_view.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_sheet_save.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_save.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_intro_ads_native.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_intro_ads_native.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_small_button_below.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_small_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/preview_grid_item.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/preview_grid_item.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_crop_image.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_crop_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_select_image.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_select_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_problem.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_problem.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_container.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_container.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_type_history.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_type_history.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_no_internet.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_no_internet.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_answer.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_answer.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_sheet_short.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_short.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_intro.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/shimmer_native_large_language_custom.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/shimmer_native_large_language_custom.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_small_button_above.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_small_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_navigation.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_navigation.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_search_page.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_search_page.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_large_button_below.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_large_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_policy.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_policy.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_search.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_warning_permission.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_warning_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_tools.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_tools.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_settings.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_delete.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_delete.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_loading.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_loading.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/print_dialog.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/print_dialog.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_language.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_sheet_more_action.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_more_action.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_intro.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_intro.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_select_file.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_select_file.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_language_start.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_language_start.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/textentry.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/textentry.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_image.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_image.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_confirm_exit.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_confirm_exit.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_favorite.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_favorite.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_welcome_back.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_welcome_back.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_edit_pdf.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_edit_pdf.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_files.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_converting.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_converting.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/shimmer_custom_all.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/shimmer_custom_all.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_sheet_set_name.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_set_name.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/dialog_more_info.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/dialog_more_info.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/native_custom_all.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/native_custom_all.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_large_button_below.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_large_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_intro_full_screen.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_intro_full_screen.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_small_button_below.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_small_button_below.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_language.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/item_language.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/item_language.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_small_button_above.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_small_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_uninstall.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_uninstall.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_native_permission.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_native_permission.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_files.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_files.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/activity_splash.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/ads_shimmer_large_button_above.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/ads_shimmer_large_button_above.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/fragment_success.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/fragment_success.xml"
+    },
+    {
+        "merged": "com.pdfeditor.readdocument.filereader.app-mergeDebugResources-99:/layout/bottom_sheet_rename.xml",
+        "source": "com.pdfeditor.readdocument.filereader.app-main-102:/layout/bottom_sheet_rename.xml"
+    }
+]

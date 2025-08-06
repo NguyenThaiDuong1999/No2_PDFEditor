@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047633991558",
+    "project_id": "asa270-pdf-reader",
+    "storage_bucket": "asa270-pdf-reader.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047633991558:android:ebebbb118203d560a43e07",
+        "android_client_info": {
+          "package_name": "com.pdfeditor.readdocument.filereader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzU7fIUnmg3SoGC0PfUQEFDKJ_A1GbHkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

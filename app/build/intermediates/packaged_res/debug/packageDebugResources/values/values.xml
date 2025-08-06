@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="actionbar_tint">#FF33B5E5</color>
+    <color name="app_color">#E42427</color>
+    <color name="app_text_color">#ff7e7e7e</color>
+    <color name="background_app">#f2f2f2</color>
+    <color name="black">#FF000000</color>
+    <color name="busy_indicator">#c0202020</color>
+    <color name="button_material_dark">#ff5a595b</color>
+    <color name="button_material_light">#ffd6d7d7</color>
+    <color name="button_normal">#00000000</color>
+    <color name="button_pressed">#8c8c8c8c</color>
+    <color name="colorAccent">#ffdf1e13</color>
+    <color name="colorPrimary">#ffdf1e13</color>
+    <color name="colorPrimaryDark">#ffd51c10</color>
+    <color name="color_200">#E5E7EB</color>
+    <color name="color_300">#D1D5DB</color>
+    <color name="color_400">#9CA3AF</color>
+    <color name="color_500">#6B7280</color>
+    <color name="color_700">#374151</color>
+    <color name="color_800">#1F2937</color>
+    <color name="dialogInfoColor">#41403f</color>
+    <color name="dialog_cancel_color">#dd1b1a</color>
+    <color name="editortxt">#ff717171</color>
+    <color name="end_color">#FE4548</color>
+    <color name="error_color_material_dark">#ff7043</color>
+    <color name="error_color_material_light">#ff5722</color>
+    <color name="header">#FF33B5E5</color>
+    <color name="itemInfocolor">#41403f</color>
+    <color name="itemTitleColor">#dd1b1a</color>
+    <color name="not_select">#C5C5C5</color>
+    <color name="start_color">#E42427</color>
+    <color name="text_border_focused">#8C8C8C</color>
+    <color name="text_border_normal">#8C8C8C</color>
+    <color name="text_border_pressed">#2572AC</color>
+    <color name="text_color">#ffffff</color>
+    <color name="text_pressed">#FFFFFF</color>
+    <color name="theamcolor">#fc0029</color>
+    <color name="thumbnail_selected_background">#bba8a8a8</color>
+    <color name="toolbar">#1E1A2C</color>
+    <color name="unselectedText">#e78a89</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="whitetransfer">#4dffffff</color>
+    <dimen name="preview_height">180dip</dimen>
+    <dimen name="toolbar_height">60dp</dimen>
+    <string name="Language">Language</string>
+    <string name="Your_opinion_matter_to_us">Your Opinion Matter To Us!</string>
+    <string name="adjust_key" translatable="false">guychl2yfcao</string>
+    <string name="all">All</string>
+    <string name="allow_access">Allow access</string>
+    <string name="allow_permission">Allow Permission</string>
+    <string name="allow_this_app_to_access_all_your_files">Allow this app to access all your files</string>
+    <string name="app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="app_name_original" translatable="false">All PDF Reader - PDF Editor</string>
+    <string name="are_you_sure_you_want_to_permanently_delete_this_file">Are you sure you want to permanently delete this file?</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="can_t_update_scores_check_your_internet_connection">Can’t update scores – check your internet connection!</string>
+    <string name="cancel">Cancel</string>
+    <string name="cannot_open_buffer">Cannot open buffer\n</string>
+    <string name="cannot_open_document_Reason">Cannot open document</string>
+    <string name="cannot_open_file_Path">Cannot open file: %1$s</string>
+    <string name="cannot_take_photo">Cannot take photo!</string>
+    <string name="choose_value">Choose value</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id" ns1:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string>
+    <string name="content_intro_1">Easily open PDF, Word, Excel, and PowerPoint documents.</string>
+    <string name="content_intro_2">Highlight content or add your signature directly in PDFs.</string>
+    <string name="content_intro_3">Quickly and effortlessly combine multiple PDF documents into a single file</string>
+    <string name="content_intro_4">Turn Word, Excel, or image files into high-quality PDFs.</string>
+    <string name="convert_excel_to_pdf_file">Convert Excel to PDF file</string>
+    <string name="convert_image_to_pdf_file">Convert Image to PDF file</string>
+    <string name="convert_to_pdf">Convert to PDF</string>
+    <string name="convert_word_to_pdf_file">Convert Word to PDF file</string>
+    <string name="converting">Converting...</string>
+    <string name="converting_header">Converting</string>
+    <string name="copied_to_clipboard">Copied to clipboard!</string>
+    <string name="date">Date</string>
+    <string name="delete">Delete</string>
+    <string name="delete_file_successfully">Delete file successfully!</string>
+    <string name="desc_dialog_warning_permission">You must allow all Permission to use this app with full feature.</string>
+    <string name="difficult_to_use">Difficult to use</string>
+    <string name="dismiss">dismiss\n</string>
+    <string name="don_t_uninstall_yet">Don’t uninstall yet</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_page_number">Enter page number</string>
+    <string name="enter_password">Enter password</string>
+    <string name="error_not_working">Error Not Working</string>
+    <string name="excel" translatable="false">Excel</string>
+    <string name="excel_to_pdf">Excel to PDF</string>
+    <string name="exit">Exit</string>
+    <string name="explore">Explore</string>
+    <string name="facebook_client_token" translatable="false">9c62953ebd568aa6908b81e2a7840ae6</string>
+    <string name="facebook_id" translatable="false">1263456281847496</string>
+    <string name="fail_to_crop_photo">Fail to crop photo</string>
+    <string name="fail_to_load_photo">Fail to load photo</string>
+    <string name="fast_battery_drain">Fast battery drain</string>
+    <string name="favorite">Favorite</string>
+    <string name="file_name_already_exist">File name already exist!</string>
+    <string name="file_not_found">File does not exist, please reload all files!</string>
+    <string name="files">Files</string>
+    <string name="fill_out_text_field">Fill out textfiled</string>
+    <string name="gcm_defaultSenderId" translatable="false">1047633991558</string>
+    <string name="get_started">Get Started</string>
+    <string name="go_to_setting">Go to setting</string>
+    <string name="google_api_key" translatable="false">AIzaSyAzU7fIUnmg3SoGC0PfUQEFDKJ_A1GbHkQ</string>
+    <string name="google_app_id" translatable="false">1:1047633991558:android:ebebbb118203d560a43e07</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAzU7fIUnmg3SoGC0PfUQEFDKJ_A1GbHkQ</string>
+    <string name="google_storage_bucket" translatable="false">asa270-pdf-reader.firebasestorage.app</string>
+    <string name="if_you_leave_now_the_editing_progress_will_be_lost_do_you_really_want_to_proceed_with_exiting">If you leave now, the editing progress will be lost. Do you really want to proceed with exiting</string>
+    <string name="image">Image</string>
+    <string name="image_to_pdf">Image to PDF</string>
+    <string name="import_text">Import</string>
+    <string name="link_server" translatable="false"/>
+    <string name="loading">Loading</string>
+    <string name="may_be_later">Not now</string>
+    <string name="merge_file">Merge File</string>
+    <string name="merge_multiple_pdf_files_into_one">Merge multiple PDF files into one</string>
+    <string name="merge_pdf_files">Merge PDF Files</string>
+    <string name="merging">Merging...</string>
+    <string name="merging_header">Merging</string>
+    <string name="more_info">More Info</string>
+    <string name="name">Name</string>
+    <string name="new_to_old">New to old</string>
+    <string name="new_update_available">🚀 New Update Available!</string>
+    <string name="next">Next</string>
+    <string name="no">No</string>
+    <string name="no_file_was_found">No file was found!</string>
+    <string name="no_further_occurrences_found">No further occurrences found</string>
+    <string name="no_internet">No Internet</string>
+    <string name="not_much_more_useful_than_the_default_features">Not much more useful than the default features</string>
+    <string name="not_supported">Not supported</string>
+    <string name="of">of</string>
+    <string name="ok">OK</string>
+    <string name="okay">okay\n</string>
+    <string name="old_to_new">Old to new</string>
+    <string name="others">Others</string>
+    <string name="page_not_found">Page not found!</string>
+    <string name="pdf" translatable="false">PDF</string>
+    <string name="pdf_merged_failed">Pdf Merged failed!!!</string>
+    <string name="pdf_reader">PDF Reader</string>
+    <string name="please_draw_anything">Please draw anything!</string>
+    <string name="please_enter_another_name">Please enter another name!</string>
+    <string name="please_enter_number">Please enter number!</string>
+    <string name="please_enter_the_reason_why_you_uninstall_the_app_here">Please enter the reason why you uninstall the app here</string>
+    <string name="please_enter_your_file_name">Please enter your file name!</string>
+    <string name="please_give_rating">Please give me a rating!</string>
+    <string name="please_select_image">Please select image!</string>
+    <string name="please_select_language_to_continue">Please select language to continue</string>
+    <string name="please_select_text">Please select text!</string>
+    <string name="ppt" translatable="false">PPT</string>
+    <string name="print_failed">print_fail</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="project_id" translatable="false">asa270-pdf-reader</string>
+    <string name="rate">Rate</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="rename">Rename</string>
+    <string name="rename_file_successfully">Rename file successfully</string>
+    <string name="request_update_application_fail">Request update application fail!</string>
+    <string name="save">Save</string>
+    <string name="save_as">Save As...</string>
+    <string name="save_file_successfully">Save file successfully!</string>
+    <string name="search_file">Search file</string>
+    <string name="search_page">Search Page</string>
+    <string name="searching_">Search</string>
+    <string name="select_file">Select File</string>
+    <string name="select_image">Select Image</string>
+    <string name="settings">Settings</string>
+    <string name="share">Share</string>
+    <string name="share_file">Share File</string>
+    <string name="share_file_successfully">Share file successfully!</string>
+    <string name="size">Size</string>
+    <string name="something_went_wrong">Something went wrong!</string>
+    <string name="sort_by">Sort by</string>
+    <string name="start">Start</string>
+    <string name="still_want_to_uninstall">Still want to uninstall</string>
+    <string name="storage">Storage</string>
+    <string name="success">Success</string>
+    <string name="successfully_converted">Successfully converted</string>
+    <string name="successfully_merged">Successfully merged</string>
+    <string name="text_not_found">Text not found</string>
+    <string name="text_permission">This app needs permissions below to work properly</string>
+    <string name="thank_u">Thank you!</string>
+    <string name="thank_you_for_choosing_us">Thank you for choosing us</string>
+    <string name="the_file_has_been_prepared">The file has been prepared!</string>
+    <string name="the_file_has_been_successfully_converted_and_saved_to_your_device">The file has been successfully\nconverted and saved to your device</string>
+    <string name="the_file_has_been_successfully_merged_and_saved_to_your_device">The file has been successfully merged and saved to your device</string>
+    <string name="this_action_may_contain_advertising">This action may contain advertising</string>
+    <string name="this_is_item_sample">This is item sample!</string>
+    <string name="title_intro_1">Read Multiple File Types</string>
+    <string name="title_intro_2">Edit Your PDF Easily</string>
+    <string name="title_intro_3">Merge PDFs Easily</string>
+    <string name="title_intro_4">Convert to PDF Instantly</string>
+    <string name="too_many_ads">Too many ads</string>
+    <string name="tools">Tools</string>
+    <string name="try_again">Try again</string>
+    <string name="tv_continue">Continue</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="unresponsive_or_laggy">Unresponsive or Laggy</string>
+    <string name="update_application_fail">Update application fail!</string>
+    <string name="update_application_success">Update application success!</string>
+    <string name="update_now">Update Now</string>
+    <string name="updated_and_ready_welcome_back">Updated and ready – welcome back!</string>
+    <string name="upgrade_now_for_a_smoother_experience_bug_fixes_for_better_performance">Upgrade now for a smoother experience, bug fixes for better performance. ⚡</string>
+    <string name="view_pdf">View PDF</string>
+    <string name="we_couldn_t_convert_your_file_please_try_again">We couldn’t convert your file.\nPlease try again.</string>
+    <string name="we_couldn_t_merge_your_file_nplease_try_again">We couldn’t merge your file.\nPlease try again.</string>
+    <string name="we_d_greatly_appreciate_if_you_can_rate_us">If you enjoy this %s, would you mind rating us on the Google Play, then?</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="what_problems_do_you_encounter_during_use">What problems do you encounter during use?</string>
+    <string name="why_did_you_uninstall_the_app">Why did you\nuninstall the app?</string>
+    <string name="word" translatable="false">Word</string>
+    <string name="word_to_pdf">Word to PDF</string>
+    <string name="yes">yes</string>
+    <style name="Base.Default_Theme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/background_app</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/color_700</item>
+    </style>
+    <style name="BaseBottomSheetDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+    <style name="BaseDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+    <style name="RatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">#5A5A5A</item>
+        <item name="colorControlActivated">#FFF732</item>
+    </style>
+    <style name="TextHeader" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">21sp</item>
+        <item name="android:fontFamily">@font/inter_semi_bold</item>
+    </style>
+    <style name="Theme.ASA120_Metal_Detector" parent="Base.Default_Theme">
+        <item name="android:fontFamily">@font/inter_regular</item>
+    </style>
+    <style name="ThemeOverlay.App.BottomNavigationView" parent="">
+        <item name="colorPrimary">@color/app_color</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+    <style name="Widget.App.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView.Colored">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.App.BottomNavigationView</item>
+    </style>
+    <style name="radius8dp">
+        <item name="cornerSize">8dp</item>
+    </style>
+    <declare-styleable name="CompassView">
+        <attr format="integer" name="azimuth"/>
+    </declare-styleable>
+    <declare-styleable name="CurvedProgressBar">
+        <attr format="dimension" name="borderSize"/>
+        <attr format="dimension" name="dotWidth"/>
+        <attr format="dimension" name="dotHeight"/>
+        <attr format="integer" name="progress"/>
+        <attr format="integer" name="maxValue"/>
+        <attr format="dimension" name="textSizeProgress"/>
+        <attr format="reference" name="textFontProgress"/>
+        <attr format="color" name="textColorProgress"/>
+        <attr format="color" name="colorDotBackground"/>
+        <attr format="color" name="colorDotProgress"/>
+    </declare-styleable>
+    <declare-styleable name="TextViewGradient">
+        <attr format="string" name="text"/>
+        <attr format="dimension" name="textSize"/>
+        <attr format="reference" name="textFont"/>
+        <attr format="color" name="textColor"/>
+        <attr format="dimension" name="radiusCorner"/>
+        <attr format="color" name="startColor"/>
+        <attr format="color" name="endColor"/>
+    </declare-styleable>
+    <declare-styleable name="ToggleImageView">
+        <attr format="reference" name="checkedImage"/>
+        <attr format="reference" name="uncheckedImage"/>
+    </declare-styleable>
+    <declare-styleable name="TwoWayView">
+
+        
+        <attr name="android:id"/>
+        <attr name="android:tag"/>
+        <attr name="android:scrollX"/>
+        <attr name="android:scrollY"/>
+        <attr name="android:background"/>
+        <attr name="android:padding"/>
+        <attr name="android:paddingLeft"/>
+        <attr name="android:paddingTop"/>
+        <attr name="android:paddingRight"/>
+        <attr name="android:paddingBottom"/>
+        <attr name="android:paddingStart"/>
+        <attr name="android:paddingEnd"/>
+        <attr name="android:focusable"/>
+        <attr name="android:focusableInTouchMode"/>
+        <attr name="android:visibility"/>
+        <attr name="android:fitsSystemWindows"/>
+        <attr name="android:scrollbars"/>
+        <attr name="android:scrollbarStyle"/>
+        <attr name="android:isScrollContainer"/>
+        <attr name="android:fadeScrollbars"/>
+        <attr name="android:scrollbarFadeDuration"/>
+        <attr name="android:scrollbarDefaultDelayBeforeFade"/>
+        <attr name="android:scrollbarSize"/>
+        <attr name="android:scrollbarThumbHorizontal"/>
+        <attr name="android:scrollbarThumbVertical"/>
+        <attr name="android:scrollbarTrackHorizontal"/>
+        <attr name="android:scrollbarTrackVertical"/>
+        <attr name="android:scrollbarAlwaysDrawHorizontalTrack"/>
+        <attr name="android:scrollbarAlwaysDrawVerticalTrack"/>
+        <attr name="android:fadingEdge"/>
+        <attr name="android:requiresFadingEdge"/>
+        <attr name="android:fadingEdgeLength"/>
+        <attr name="android:nextFocusLeft"/>
+        <attr name="android:nextFocusRight"/>
+        <attr name="android:nextFocusUp"/>
+        <attr name="android:nextFocusDown"/>
+        <attr name="android:nextFocusForward"/>
+        <attr name="android:clickable"/>
+        <attr name="android:longClickable"/>
+        <attr name="android:saveEnabled"/>
+        <attr name="android:filterTouchesWhenObscured"/>
+        <attr name="android:drawingCacheQuality"/>
+        <attr name="android:keepScreenOn"/>
+        <attr name="android:duplicateParentState"/>
+        <attr name="android:minHeight"/>
+        <attr name="android:minWidth"/>
+        <attr name="android:soundEffectsEnabled"/>
+        <attr name="android:hapticFeedbackEnabled"/>
+        <attr name="android:contentDescription"/>
+        <attr name="android:onClick"/>
+        <attr name="android:overScrollMode"/>
+        <attr name="android:alpha"/>
+        <attr name="android:translationX"/>
+        <attr name="android:translationY"/>
+        <attr name="android:transformPivotX"/>
+        <attr name="android:transformPivotY"/>
+        <attr name="android:rotation"/>
+        <attr name="android:rotationX"/>
+        <attr name="android:rotationY"/>
+        <attr name="android:scaleX"/>
+        <attr name="android:scaleY"/>
+        <attr name="android:verticalScrollbarPosition"/>
+        <attr name="android:layerType"/>
+        <attr name="android:layoutDirection"/>
+        <attr name="android:textDirection"/>
+        <attr name="android:textAlignment"/>
+
+        
+        <attr name="android:orientation"/>
+
+        
+        <attr name="android:choiceMode"/>
+        <attr name="android:drawSelectorOnTop"/>
+        <attr name="android:listSelector"/>
+
+    </declare-styleable>
+</resources>

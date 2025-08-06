@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/filesFragment">
+
+    <fragment
+        android:id="@+id/filesFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.main.files.FilesFragment"
+        android:label="FilesFragment"
+        tools:layout="@layout/fragment_files"
+        />
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.main.favorite.FavoriteFragment"
+        android:label="FavoriteFragment"
+        tools:layout="@layout/fragment_favorite"/>
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.main.tools.ToolsFragment"
+        android:label="ToolsFragment"
+        tools:layout="@layout/fragment_tools"/>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.pdfeditor.readdocument.filereader.ui.feature.main.settings.SettingsFragment"
+        android:label="SettingsFragment"
+        tools:layout="@layout/fragment_settings"/>
+</navigation>

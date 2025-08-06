@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.pdfeditor.readdocument.filereader.view_model.CommonVM

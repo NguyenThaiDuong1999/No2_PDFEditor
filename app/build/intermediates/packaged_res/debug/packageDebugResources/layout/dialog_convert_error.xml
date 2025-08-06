@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_white"
+    android:gravity="center"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="24dp" >
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/img_error_convert"
+        android:layout_marginBottom="8dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/something_went_wrong"
+        android:textColor="@color/color_700"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="@font/poppins_semibold" />
+    <TextView
+        android:id="@+id/tv_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/we_couldn_t_merge_your_file_nplease_try_again"
+        android:gravity="center"
+        android:layout_marginHorizontal="24dp"
+        android:textColor="@color/color_500"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="@font/poppins_medium"
+        />
+
+    <TextView
+        android:id="@+id/tv_try_again"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/try_again"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins_semibold"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:background="@drawable/bg_btn_app_gradient" />
+</LinearLayout>

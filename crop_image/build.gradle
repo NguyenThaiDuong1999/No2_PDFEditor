@@ -1,0 +1,37 @@
+apply plugin: 'com.android.library'
+
+dependencies {
+  implementation fileTree(dir: 'libs', include: ['*.jar'])
+
+  implementation "io.reactivex.rxjava2:rxjava:2.1.10"
+  implementation "io.reactivex.rxjava2:rxandroid:2.0.2"
+}
+
+android {
+  namespace 'com.isseiaoki.simplecropview'
+
+  compileSdkVersion 28
+
+  defaultConfig {
+
+    minSdkVersion 14
+    targetSdkVersion 28
+    versionCode 26
+    versionName "1.1.8"
+    consumerProguardFiles 'proguard-rules.pro'
+  }
+
+//  dexOptions {
+//    preDexLibraries = false
+//  }
+}
+
+def file = project.rootProject.file('local.properties')
+if (!file.exists()) return
+
+group = 'com.isseiaoki'
+version = '1.1.8'
+def siteUrl = 'https://github.com/IsseiAoki/SimpleCropView'
+def gitUrl = 'https://github.com/IsseiAoki/SimpleCropView.git'
+Properties properties = new Properties()
+properties.load(project.rootProject.file('local.properties').newDataInputStream())

@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml:2:13-83
+INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml:2:13-83
+	package
+		INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml
+	xmlns:android
+		ADDED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml:2:23-81
+uses-sdk
+INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml reason: use-sdk injection requested
+INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml
+INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml
+	android:targetSdkVersion
+		INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml
+	android:minSdkVersion
+		INJECTED from /Users/duongdeptrai/Desktop/MyApp/No2_PDFEditor/crop_image/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest2856809527513752056.xml

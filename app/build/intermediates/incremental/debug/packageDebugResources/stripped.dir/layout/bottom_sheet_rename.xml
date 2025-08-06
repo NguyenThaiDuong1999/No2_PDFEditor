@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="16dp"
+        android:layout_marginStart="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/ic_edit_red" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="@string/rename"
+            android:textColor="@color/color_700"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="16dp"
+        android:background="@color/color_300" />
+
+    <EditText
+        android:id="@+id/ed_rename"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="16dp"
+        android:layout_height="48dp"
+        android:hint="@string/enter_name"
+        android:textColorHint="@color/color_400"
+        android:textColor="@color/color_800"
+        android:textSize="14sp"
+        android:fontFamily="@font/poppins_medium"
+        android:background="@drawable/bg_search_bar"
+        android:paddingHorizontal="16dp"
+        android:maxLines="2" 
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp"/>
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal"
+        android:layout_marginHorizontal="16dp">
+        <TextView
+            android:id="@+id/tv_cancel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="24dp"
+            android:text="@string/cancel"
+            android:textColor="@color/color_500"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:background="@drawable/bg_transparent" />
+
+        <TextView
+            android:id="@+id/tv_ok"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/ok"
+            android:textColor="@color/white"
+            android:fontFamily="@font/poppins_semibold"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:background="@drawable/bg_btn_app_color" />
+    </LinearLayout>
+</LinearLayout>
